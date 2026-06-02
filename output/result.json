@@ -1,0 +1,11 @@
+{
+  "assignment" : {
+    "T0" : 0,
+    "T1" : 1,
+    "T2" : 1
+  },
+  "penalty" : 63.6,
+  "runtime_ms" : 16,
+  "feasible" : true,
+  "violation_reason" : ""
+}
